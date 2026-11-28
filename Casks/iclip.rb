@@ -1,11 +1,11 @@
 cask "iclip" do
-  version "3.5.1"
-  sha256 "c18a37240123a940aea12b9c3169795cfbefedb6dcfc8de9a9287bc9e2a74ca9"
+  version "3.6.0"
+  sha256 "322cb26b2c88cdd6702edab48837b486621c7245d129fe9de3aa5a310551bd96"
 
   url "https://github.com/fanaruto/iClip/releases/download/v#{version}/iClip-macOS.dmg",
       verified: "github.com/fanaruto/iClip/"
   name "iClip"
-  desc "Native Swift macOS clipboard manager with Liquid Glass UI, offline OCR and local encryption"
+  desc "Native Swift macOS clipboard manager with Liquid Glass UI, edge docking, offline OCR and local encryption"
   homepage "https://app.webfooo.com/iClip"
 
   livecheck do
