@@ -1,6 +1,6 @@
 cask "iclip" do
-  version "3.6.0"
-  sha256 "322cb26b2c88cdd6702edab48837b486621c7245d129fe9de3aa5a310551bd96"
+  version "3.6.3"
+  sha256 "b019ae0ec0a79fcef47b83f5a9caa50344707ec1a851f5a6069c50aff352ce8c"
 
   url "https://github.com/fanaruto/iClip/releases/download/v#{version}/iClip-macOS.dmg",
       verified: "github.com/fanaruto/iClip/"
